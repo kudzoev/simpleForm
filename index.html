@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контактная форма</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+    <div class="container">
+        <header class="header">
+            <h1 class="header__title">Контактная форма</h1>
+            <p class="header__subtitle">Напишите - свяжемся в ближайшее время</p>
+        </header>
+
+        <form id="contactForm" class="form" novalidate>
+            <div class="form__group">
+                <label for="name" class="form__label">
+                    Ваше имя <span class="form__required">*</span>
+                </label>
+                <input type="text" class="form__input" name="name" required id="name" autocomplete="name">
+                <span class="form__error-message" id="nameError"></span>
+            </div>
+            <div class="form__group">
+                <label for="email" class="form__label">
+                    Email <span class="form__required">*</span>
+                </label>
+                <input type="email" class="form__input" name="email" required id="email" autocomplete="email">
+                <span class="form__error-message" id="emailError"></span>
+            </div>
+             <div class="form__group">
+                <label for="phone" class="form__label">
+                    Телефон <span class="form__required">*</span>
+                </label>
+                <input type="tel" class="form__input" name="phone" required id="phone" autocomplete="tel">
+                <span class="form__error-message" id="phoneError"></span>
+            </div>
+            <div class="form__group">
+                <label for="subject" class="form__label">
+                    Укажите тему обращения
+                </label>
+                <select class="form__select" id="subject" name="subject">
+                    <option value="">Выберите тему</option>
+                    <option value="consultation">Консультация по сервису</option>
+                    <option value="partnership">Сотрудничество</option>
+                    <option value="support">Техническая поддержка</option>
+                    <option value="other">Другое</option>
+                </select>
+                <span class="form__error-message" id="subjectError"></span>
+            </div>
+            <div class="form__group">
+                <label for="message" class="form__label">
+                    Сообщение <span class="form__required">*</span>
+                </label>
+                <textarea name="message" id="message" class="form__textarea" rows="6" required></textarea>
+                <span class="form__error-message" id="messageError"></span>
+            </div>
+            <div class="form__group form__group--checkbox" id="agreementGroup">
+                <input type="checkbox" class="form__checkbox" id="agreement" name="agreement" required>
+                <label for="agreement" class="form__label form__label--checkbox">
+                    Даю согласие на обработку персональных данных <span class="form__required">*</span>
+                </label>
+                <span class="form__error-message" id="agreementError"></span>
+            </div>
+            <button class="form__button">
+                Отправить сообщение
+            </button>
+        </form>
+    </div>
+
+    <script src="main.js">
+
+    </script>
+</body>
+</html>
